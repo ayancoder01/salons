@@ -1,0 +1,374 @@
+[
+  {
+    "id": "alus01",
+    "name": "Alora Luxury Unisex Salon - HSR Layout",
+    "preview": "Eyebrow threading\r...",
+    "mdPath": "alus01/details.md",
+    "imageRoot": "alus01/asset",
+    "images": [
+      "download (1).jpg",
+      "unnamed (1).jpg",
+      "unnamed (1).png",
+      "unnamed (2).jpg",
+      "unnamed (3).jpg",
+      "unnamed (4).jpg",
+      "unnamed (5).jpg",
+      "unnamed (6).jpg",
+      "unnamed.jpg",
+      "unnamed.png"
+    ],
+    "theme": "theme-luxury",
+    "layout": "layout-split-left"
+  },
+  {
+    "id": "bbp02",
+    "name": "Bindu beauty parlor",
+    "preview": "Eyebrow threading\r...",
+    "mdPath": "bbp02/bbp02.md",
+    "imageRoot": "bbp02/bbp02",
+    "images": [
+      "download (1).jpg",
+      "unnamed (1).jpg",
+      "unnamed (2).jpg",
+      "unnamed (3).jpg",
+      "unnamed (4).jpg",
+      "unnamed (5).jpg",
+      "unnamed (6).jpg",
+      "unnamed (7).jpg",
+      "unnamed (8).jpg",
+      "unnamed.jpg"
+    ],
+    "theme": "theme-minimal",
+    "layout": "layout-split-right"
+  },
+  {
+    "id": "bms03",
+    "name": "Bouns Mens Salon & Parlour",
+    "preview": "Hair colouring\r...",
+    "mdPath": "bms03/bms03.md",
+    "imageRoot": "bms03/bms03",
+    "images": [
+      "download (2).jpg",
+      "download.jpg",
+      "unnamed (1).jpg",
+      "unnamed (2).jpg",
+      "unnamed (3).jpg",
+      "unnamed.jpg"
+    ],
+    "theme": "theme-editorial",
+    "layout": "layout-hero-stack"
+  },
+  {
+    "id": "bstgs04",
+    "name": "Barber Shop The Gentlemen's Salon",
+    "preview": "Hair colouring\r...",
+    "mdPath": "bstgs04/bstgs04.md",
+    "imageRoot": "bstgs04/bstgs04",
+    "images": [
+      "download (1).jpg",
+      "download.jpg",
+      "unnamed (1).jpg",
+      "unnamed (2).jpg",
+      "unnamed (3).jpg",
+      "unnamed (4).jpg",
+      "unnamed (5).jpg",
+      "unnamed.jpg"
+    ],
+    "theme": "theme-luxury",
+    "layout": "layout-split-left"
+  },
+  {
+    "id": "chbs05",
+    "name": "Celebrity's Hair & Beauty Spa",
+    "preview": "Eyebrow beautification\r...",
+    "mdPath": "chbs05/chbs05.md",
+    "imageRoot": "chbs05/chbs05",
+    "images": [],
+    "theme": "theme-minimal",
+    "layout": "layout-split-right"
+  },
+  {
+    "id": "es06",
+    "name": "Expert salon",
+    "preview": "Hair colouring\r...",
+    "mdPath": "es06/es06.md",
+    "imageRoot": "es06/es06",
+    "images": [
+      "download (2).jpg",
+      "download.jpg",
+      "unnamed (1).jpg",
+      "unnamed.jpg"
+    ],
+    "theme": "theme-editorial",
+    "layout": "layout-hero-stack"
+  },
+  {
+    "id": "hns07",
+    "name": "Hair 'N' Shape Mens Beauty Salon",
+    "preview": "not given\r...",
+    "mdPath": "hns07/hns07.md",
+    "imageRoot": "hns07/hns07",
+    "images": [
+      "download (1).jpg",
+      "download.jpg",
+      "unnamed (1).jpg",
+      "unnamed (2).jpg",
+      "unnamed (3).jpg",
+      "unnamed (4).jpg",
+      "unnamed.jpg"
+    ],
+    "theme": "theme-luxury",
+    "layout": "layout-split-left"
+  },
+  {
+    "id": "hohs08",
+    "name": "HOUSE OF HAIR SALON",
+    "preview": "Hair colouring\r...",
+    "mdPath": "hohs08/hohs08.md",
+    "imageRoot": "hohs08/hohs08",
+    "images": [
+      "download (2).jpg",
+      "download.jpg",
+      "unnamed (1).jpg",
+      "unnamed (2).jpg",
+      "unnamed (3).jpg",
+      "unnamed (4).jpg",
+      "unnamed (5).jpg",
+      "unnamed.jpg"
+    ],
+    "theme": "theme-minimal",
+    "layout": "layout-split-right"
+  },
+  {
+    "id": "jbp09",
+    "name": "Julie's Beauty Parlour",
+    "preview": "not given\r...",
+    "mdPath": "jbp09/jbp09.md",
+    "imageRoot": "jbp09/jbp09",
+    "images": [
+      "download (2).jpg",
+      "unnamed (1).jpg",
+      "unnamed (2).jpg",
+      "unnamed (3).jpg",
+      "unnamed.jpg"
+    ],
+    "theme": "theme-editorial",
+    "layout": "layout-hero-stack"
+  },
+  {
+    "id": "llbp10",
+    "name": "Lisha Latest Beauty Parlour",
+    "preview": "Eyebrow beautification\r...",
+    "mdPath": "llbp10/llbp10.md",
+    "imageRoot": "llbp10/llbp10",
+    "images": [
+      "download.jpg",
+      "unnamed (1).jpg",
+      "unnamed.jpg"
+    ],
+    "theme": "theme-luxury",
+    "layout": "layout-split-left"
+  },
+  {
+    "id": "mbs11",
+    "name": "Mirrors Beauty Salon",
+    "preview": "Eyebrow threading\r...",
+    "mdPath": "mbs11/mbs11.md",
+    "imageRoot": "mbs11/mbs11",
+    "images": [
+      "download (1).jpg",
+      "download.jpg",
+      "unnamed (1).jpg",
+      "unnamed (2).jpg",
+      "unnamed (3).jpg",
+      "unnamed (4).jpg",
+      "unnamed (5).jpg",
+      "unnamed (6).jpg",
+      "unnamed (7).jpg",
+      "unnamed (8).jpg",
+      "unnamed.jpg"
+    ],
+    "theme": "theme-minimal",
+    "layout": "layout-split-right"
+  },
+  {
+    "id": "misalon12",
+    "name": "Mi Salon & Cosmetics HSR Layout Biggest Salon",
+    "preview": "Acne treatments\r...",
+    "mdPath": "misalon12/misalon12.md",
+    "imageRoot": "misalon12/misalon12",
+    "images": [
+      "download (1).jpg",
+      "unnamed (1).jpg",
+      "unnamed (2).jpg",
+      "unnamed (3).jpg",
+      "unnamed (4).jpg",
+      "unnamed (5).jpg",
+      "unnamed (6).jpg",
+      "unnamed (7).jpg",
+      "unnamed (8).jpg",
+      "unnamed (9).jpg",
+      "unnamed.jpg"
+    ],
+    "theme": "theme-editorial",
+    "layout": "layout-hero-stack"
+  },
+  {
+    "id": "phlms13",
+    "name": "Perfect Hair Look Men's Salon",
+    "preview": "Hair colouring\r...",
+    "mdPath": "phlms13/phlms13.md",
+    "imageRoot": "phlms13/phlms13",
+    "images": [
+      "download (1).jpg",
+      "unnamed (1).jpg",
+      "unnamed.jpg"
+    ],
+    "theme": "theme-luxury",
+    "layout": "layout-split-left"
+  },
+  {
+    "id": "raybs14",
+    "name": "RAY BEAUTY STUDIO",
+    "preview": "Eyebrow beautification\r...",
+    "mdPath": "raybs14/raybs14.md",
+    "imageRoot": "raybs14/raybs14",
+    "images": [
+      "download.jpg",
+      "unnamed (1).jpg",
+      "unnamed (2).jpg",
+      "unnamed (3).jpg",
+      "unnamed (4).jpg",
+      "unnamed (5).jpg",
+      "unnamed (6).jpg",
+      "unnamed.jpg"
+    ],
+    "theme": "theme-minimal",
+    "layout": "layout-split-right"
+  },
+  {
+    "id": "rbs15",
+    "name": "Radiance Beauty Studio HSR",
+    "preview": "Acne treatments\r...",
+    "mdPath": "rbs15/rbs15.md",
+    "imageRoot": "rbs15/rbs15",
+    "images": [
+      "download.jpg",
+      "unnamed (1).jpg",
+      "unnamed (2).jpg",
+      "unnamed (3).jpg",
+      "unnamed (4).jpg",
+      "unnamed.jpg"
+    ],
+    "theme": "theme-editorial",
+    "layout": "layout-hero-stack"
+  },
+  {
+    "id": "risebs16",
+    "name": "Rise beauty studio",
+    "preview": "Updos\r...",
+    "mdPath": "risebs16/risebs16.md",
+    "imageRoot": "risebs16/risebs16",
+    "images": [
+      "download (1).jpg",
+      "unnamed (1).jpg",
+      "unnamed (2).jpg",
+      "unnamed (3).jpg",
+      "unnamed (4).jpg",
+      "unnamed (5).jpg",
+      "unnamed (6).jpg",
+      "unnamed (7).jpg",
+      "unnamed (8).jpg",
+      "unnamed.jpg"
+    ],
+    "theme": "theme-luxury",
+    "layout": "layout-split-left"
+  },
+  {
+    "id": "sbc17",
+    "name": "Sparkles beauty care hsr sector 7",
+    "preview": "Acrylic nails\r...",
+    "mdPath": "sbc17/sbc17.md",
+    "imageRoot": "sbc17/sbc17",
+    "images": [
+      "download.jpg",
+      "thumbnail.jpg",
+      "unnamed (1).jpg",
+      "unnamed (2).jpg",
+      "unnamed (3).jpg",
+      "unnamed (4).jpg",
+      "unnamed (5).jpg",
+      "unnamed (6).jpg",
+      "unnamed (7).jpg",
+      "unnamed (8).jpg",
+      "unnamed.jpg"
+    ],
+    "theme": "theme-minimal",
+    "layout": "layout-split-right"
+  },
+  {
+    "id": "smus18",
+    "name": "Scissor & mirror unisex salon in HSR Layout Bangalore",
+    "preview": "Keratin treatments\r...",
+    "mdPath": "smus18/smus18.md",
+    "imageRoot": "smus18/smus18",
+    "images": [
+      "download (1).jpg",
+      "download.jpg",
+      "unnamed (1).jpg",
+      "unnamed (2).jpg",
+      "unnamed (3).jpg",
+      "unnamed (4).jpg",
+      "unnamed (5).jpg",
+      "unnamed (6).jpg",
+      "unnamed (7).jpg",
+      "unnamed (8).jpg",
+      "unnamed (9).jpg",
+      "unnamed.jpg"
+    ],
+    "theme": "theme-editorial",
+    "layout": "layout-hero-stack"
+  },
+  {
+    "id": "tgot19",
+    "name": "The Game Of Tools unisex salon",
+    "preview": "Updos\r...",
+    "mdPath": "tgot19/tgot19.md",
+    "imageRoot": "tgot19/tgot19",
+    "images": [
+      "download (1).jpg",
+      "unnamed (1).jpg",
+      "unnamed (2).jpg",
+      "unnamed (3).jpg",
+      "unnamed (4).jpg",
+      "unnamed (5).jpg",
+      "unnamed.jpg"
+    ],
+    "theme": "theme-luxury",
+    "layout": "layout-split-left"
+  },
+  {
+    "id": "vbms&ms20",
+    "name": "Vanisri Beauty Salon & Makeover Studio",
+    "preview": "Acne treatments\r...",
+    "mdPath": "vbms&ms20/vbms&ms20.md",
+    "imageRoot": "vbms&ms20/vbms&ms20",
+    "images": [
+      "download (1).jpg",
+      "unnamed (1).jpg",
+      "unnamed (10).jpg",
+      "unnamed (11).jpg",
+      "unnamed (2).jpg",
+      "unnamed (3).jpg",
+      "unnamed (4).jpg",
+      "unnamed (5).jpg",
+      "unnamed (6).jpg",
+      "unnamed (7).jpg",
+      "unnamed (8).jpg",
+      "unnamed (9).jpg",
+      "unnamed.jpg"
+    ],
+    "theme": "theme-minimal",
+    "layout": "layout-split-right"
+  }
+]
